@@ -1,0 +1,14 @@
+name: ssm-scp
+version: 1.2.0
+license: GPL-3.0-or-later
+
+crystal: ">= 1.20.0"
+
+targets:
+  ssm-scp:
+    main: ssm-scp.cr
+
+development_dependencies:
+  ameba:
+    github: crystal-ameba/ameba
+    version: ~> 1.7
